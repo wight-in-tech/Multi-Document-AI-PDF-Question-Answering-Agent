@@ -1,0 +1,17 @@
+streamlit==1.31.1
+langchain==0.1.16
+langchain-community==0.0.36
+langchain-core==0.1.53
+langchain-groq==0.1.5
+groq==0.9.0
+httpx==0.27.0
+sentence-transformers==2.2.2
+transformers==4.36.2
+huggingface-hub==0.23.5
+tokenizers==0.15.2
+faiss-cpu
+torch==2.0.1
+
+numpy==1.26.4
+pypdf==3.17.4
+python-dotenv==1.0.1
